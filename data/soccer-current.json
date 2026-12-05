@@ -2,9 +2,9 @@
   "league": "English Premier League",
   "season": "2026-27",
   "source": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
-  "updated_utc": "2026-12-04T09:57:02.078661+00:00",
-  "latest_match": "2026-12-02",
-  "matches_count": 129,
+  "updated_utc": "2026-12-05T01:52:21.050773+00:00",
+  "latest_match": "2026-12-03",
+  "matches_count": 130,
   "team_count": 20,
   "rejected_rows": 0,
   "historical_only": true,
@@ -1247,40 +1247,40 @@
     {
       "name": "Fulham",
       "season": {
-        "n": 12,
-        "scored_05": 0.8333,
-        "scored_15": 0.1667,
-        "conceded_05": 0.75,
-        "first_half_scored": 0.4167,
+        "n": 13,
+        "scored_05": 0.8462,
+        "scored_15": 0.1538,
+        "conceded_05": 0.7692,
+        "first_half_scored": 0.4615,
         "goals_for": 1.0,
-        "goals_against": 1.25,
-        "xg_for": 1.397,
-        "xg_against": 1.423,
-        "shots_on_target": 4.417
+        "goals_against": 1.231,
+        "xg_for": 1.355,
+        "xg_against": 1.352,
+        "shots_on_target": 4.231
       },
       "last5": {
         "n": 5,
         "scored_05": 1.0,
         "scored_15": 0.0,
-        "conceded_05": 0.8,
-        "first_half_scored": 0.4,
+        "conceded_05": 1.0,
+        "first_half_scored": 0.6,
         "goals_for": 1.0,
-        "goals_against": 1.0,
-        "xg_for": 1.166,
-        "xg_against": 1.44,
-        "shots_on_target": 4.0
+        "goals_against": 1.2,
+        "xg_for": 1.226,
+        "xg_against": 1.436,
+        "shots_on_target": 3.8
       },
       "last10": {
         "n": 10,
         "scored_05": 0.9,
-        "scored_15": 0.1,
+        "scored_15": 0.0,
         "conceded_05": 0.7,
         "first_half_scored": 0.4,
-        "goals_for": 1.0,
-        "goals_against": 1.1,
-        "xg_for": 1.446,
-        "xg_against": 1.336,
-        "shots_on_target": 4.7
+        "goals_for": 0.9,
+        "goals_against": 0.9,
+        "xg_for": 1.217,
+        "xg_against": 1.188,
+        "shots_on_target": 4.3
       },
       "home": {
         "n": 6,
@@ -1295,18 +1295,32 @@
         "shots_on_target": 5.333
       },
       "away": {
-        "n": 6,
-        "scored_05": 0.6667,
+        "n": 7,
+        "scored_05": 0.7143,
         "scored_15": 0.0,
-        "conceded_05": 0.6667,
-        "first_half_scored": 0.1667,
-        "goals_for": 0.667,
-        "goals_against": 0.833,
-        "xg_for": 1.162,
-        "xg_against": 1.443,
-        "shots_on_target": 3.5
+        "conceded_05": 0.7143,
+        "first_half_scored": 0.2857,
+        "goals_for": 0.714,
+        "goals_against": 0.857,
+        "xg_for": 1.117,
+        "xg_against": 1.307,
+        "shots_on_target": 3.286
       },
       "games": [
+        {
+          "date": "2026-12-03",
+          "opponent": "Tottenham",
+          "venue": "away",
+          "gf": 1,
+          "ga": 1,
+          "scored_05": true,
+          "scored_15": false,
+          "conceded_05": true,
+          "first_half_scored": true,
+          "xgf": 0.85,
+          "xga": 0.49,
+          "sot": 2.0
+        },
         {
           "date": "2026-11-29",
           "opponent": "Bournemouth",
@@ -3703,52 +3717,52 @@
     {
       "name": "Tottenham",
       "season": {
-        "n": 12,
-        "scored_05": 0.5833,
-        "scored_15": 0.5,
-        "conceded_05": 0.5,
-        "first_half_scored": 0.3333,
-        "goals_for": 1.167,
-        "goals_against": 0.917,
-        "xg_for": 1.367,
-        "xg_against": 1.099,
-        "shots_on_target": 4.75
+        "n": 13,
+        "scored_05": 0.6154,
+        "scored_15": 0.4615,
+        "conceded_05": 0.5385,
+        "first_half_scored": 0.3077,
+        "goals_for": 1.154,
+        "goals_against": 0.923,
+        "xg_for": 1.299,
+        "xg_against": 1.08,
+        "shots_on_target": 4.462
       },
       "last5": {
         "n": 5,
         "scored_05": 0.8,
-        "scored_15": 0.8,
-        "conceded_05": 0.2,
+        "scored_15": 0.6,
+        "conceded_05": 0.4,
         "first_half_scored": 0.6,
-        "goals_for": 1.6,
-        "goals_against": 0.2,
-        "xg_for": 1.796,
-        "xg_against": 0.75,
-        "shots_on_target": 6.0
+        "goals_for": 1.4,
+        "goals_against": 0.4,
+        "xg_for": 1.746,
+        "xg_against": 0.826,
+        "shots_on_target": 5.4
       },
       "last10": {
         "n": 10,
-        "scored_05": 0.7,
+        "scored_05": 0.8,
         "scored_15": 0.6,
-        "conceded_05": 0.4,
+        "conceded_05": 0.5,
         "first_half_scored": 0.4,
-        "goals_for": 1.4,
-        "goals_against": 0.6,
-        "xg_for": 1.479,
-        "xg_against": 0.856,
-        "shots_on_target": 4.7
+        "goals_for": 1.5,
+        "goals_against": 0.7,
+        "xg_for": 1.421,
+        "xg_against": 0.849,
+        "shots_on_target": 4.8
       },
       "home": {
-        "n": 6,
-        "scored_05": 0.6667,
-        "scored_15": 0.6667,
-        "conceded_05": 0.5,
-        "first_half_scored": 0.5,
-        "goals_for": 1.5,
+        "n": 7,
+        "scored_05": 0.7143,
+        "scored_15": 0.5714,
+        "conceded_05": 0.5714,
+        "first_half_scored": 0.4286,
+        "goals_for": 1.429,
         "goals_against": 1.0,
-        "xg_for": 1.713,
-        "xg_against": 0.742,
-        "shots_on_target": 6.333
+        "xg_for": 1.539,
+        "xg_against": 0.757,
+        "shots_on_target": 5.571
       },
       "away": {
         "n": 6,
@@ -3763,6 +3777,20 @@
         "shots_on_target": 3.167
       },
       "games": [
+        {
+          "date": "2026-12-03",
+          "opponent": "Fulham",
+          "venue": "home",
+          "gf": 1,
+          "ga": 1,
+          "scored_05": true,
+          "scored_15": false,
+          "conceded_05": true,
+          "first_half_scored": false,
+          "xgf": 0.49,
+          "xga": 0.85,
+          "sot": 1.0
+        },
         {
           "date": "2026-11-29",
           "opponent": "Sunderland",
@@ -6599,6 +6627,19 @@
       "axg": 1.4,
       "hst": 5.0,
       "ast": 3.0
+    },
+    {
+      "date": "2026-12-03",
+      "home": "Tottenham",
+      "away": "Fulham",
+      "hg": 1,
+      "ag": 1,
+      "hthg": 0.0,
+      "htag": 1.0,
+      "hxg": 0.49,
+      "axg": 0.85,
+      "hst": 1.0,
+      "ast": 2.0
     }
   ],
   "note": "Historical scoring frequencies are not predictions. No current betting prices or lineup verification included."
